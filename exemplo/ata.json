@@ -1,0 +1,42 @@
+{
+  "meeting": "Condominium board — December",
+  "reference_date": "2026-12-18",
+  "attendees": [
+    "Ana",
+    "Bruno",
+    "Carla",
+    "Diego"
+  ],
+  "decisions": [
+    {
+      "text": "Approve elevator maintenance contract",
+      "owner": "Ana",
+      "due": "2026-12-20",
+      "status": "done"
+    },
+    {
+      "text": "Publish updated pool rules",
+      "owner": "Bruno",
+      "due": "2026-12-10",
+      "status": "done"
+    },
+    {
+      "text": "Get three quotes for facade painting",
+      "owner": "Carla",
+      "due": "2026-12-12",
+      "status": "open"
+    },
+    {
+      "text": "Schedule annual assembly",
+      "owner": "Diego",
+      "due": "2027-01-15",
+      "status": "open"
+    },
+    {
+      "text": "Review garage camera coverage",
+      "owner": "",
+      "due": "",
+      "status": "open"
+    }
+  ]
+}
